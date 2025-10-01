@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pseudo Selectors</title>
+  <style>
+   
+    .hover-demo:hover {
+      background-color: rgb(217, 235, 15);
+      cursor: pointer;
+    }
+
+    a:link {
+      color: green;
+      text-decoration: none;
+    }
+
+    a:active {
+      color: red;
+    }
+
+    ul li:first-child {
+      font-weight: bold;
+      color: navy;
+    }
+
+    .first-line-demo::first-line {
+      font-variant: small-caps;
+      color: darkorange;
+    }
+  </style>
+</head>
+<body>
+  <h1>Pseudo-Selectors in CSS</h1>
+
+  <section>
+    <h2>1. :hover</h2>
+    <p class="hover-demo">Place your mouse over this text and see what happens.</p>
+    <p>The <code>:hover</code> selector changes the style of an element when the cursor is on it. It is mostly used for buttons, menus, and links to show they can be interacted with.</p>
+  </section>
+
+  <section>
+    <h2>2. :link</h2>
+    <a href="https://vvu.edu.gh">Go to vvu.edu.gh</a>
+    <p>The <code>:link</code> selector affects links that the user has not opened yet. It is useful for defining how fresh or new links should appear.</p>
+  </section>
+
+  <section>
+    <h2>3. :active</h2>
+    <a href="https://vvu.edu.gh">Click Me</a>
+    <p>The <code>:active</code> selector works the moment a link or element is being clicked. It gives a quick visual response while pressing it down.</p>
+  </section>
+
+  <section>
+    <h2>4. :first-child</h2>
+    <ul>
+      <li>This is styled because it is the first item</li>
+      <li>Second item</li>
+      <li>Third item</li>
+    </ul>
+    <p>The <code>:first-child</code> selector picks out the very first child element of its parent. Here, only the first list item looks different.</p>
+  </section>
+
+  <section>
+    <h2>5. ::first-line</h2>
+    <p class="first-line-demo">
+      Only the first line of this text is styled with small-caps and orange. The rest of the paragraph shows normally to make the effect clear.
+    </p>
+    <p>The <code>::first-line</code> selector applies styles just to the first line of a block of text. It can be used for decorative headings or introductions.</p>
+  </section>
+</body>
+</html>
